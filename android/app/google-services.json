@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "343801142337",
+    "project_id": "cabcompareai",
+    "storage_bucket": "cabcompareai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343801142337:android:ac4e31e54c752aeb57bac0",
+        "android_client_info": {
+          "package_name": "com.example.cab_compare_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQQB4gFI6SASh2eb09lB46fwW7NuGgrDE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
